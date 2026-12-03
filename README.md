@@ -15,7 +15,7 @@ MySQL migration query auto generate on Laravel/Lumen
 
 1. require library (Laravel/Lumen)
 ```
-composer require "howyi/conv-laravel" --dev
+composer require "infiniteloop/conv-laravel" --dev
 ```
 
 2. publish config (only Laravel)
