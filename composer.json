@@ -1,18 +1,20 @@
 {
-    "name": "howyi/conv-laravel",
+    "name": "infiniteloop/conv-laravel",
     "description": "MySQL migration query auto generate on Laravel/Lumen",
     "type": "library",
     "license": "MIT",
     "authors": [
         {
-            "name":  "Hayashi Takuya",
-            "email": "howyi.lq@gmail.com"
+            "name":  "Hayashi Takuya"
         }
     ],
+    "replace": {
+        "howyi/conv-laravel": "self.version"
+    },
     "minimum-stability": "stable",
     "require": {
         "php": ">=8.1",
-        "howyi/conv": "^2.2",
+        "infiniteloop/conv": "^2.2",
         "illuminate/support": "^5.5 || ^6.0 || ^7.0 || ^8.0 || ^9.0 || ^10.0 || ^11.0 || ^12.0 || ^13.0",
         "illuminate/console": "^5.5 || ^6.0 || ^7.0 || ^8.0 || ^9.0 || ^10.0 || ^11.0 || ^12.0 || ^13.0"
     },
