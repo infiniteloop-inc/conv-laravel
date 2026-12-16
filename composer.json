@@ -1,5 +1,5 @@
 {
-    "name": "infiniteloop/conv-laravel",
+    "name": "infiniteloop-inc/conv-laravel",
     "description": "MySQL migration query auto generate on Laravel/Lumen",
     "type": "library",
     "license": "MIT",
@@ -14,7 +14,7 @@
     "minimum-stability": "stable",
     "require": {
         "php": ">=8.1",
-        "infiniteloop/conv": "^2.2",
+        "infiniteloop-inc/conv": "^2.2",
         "illuminate/support": "^5.5 || ^6.0 || ^7.0 || ^8.0 || ^9.0 || ^10.0 || ^11.0 || ^12.0 || ^13.0",
         "illuminate/console": "^5.5 || ^6.0 || ^7.0 || ^8.0 || ^9.0 || ^10.0 || ^11.0 || ^12.0 || ^13.0"
     },
